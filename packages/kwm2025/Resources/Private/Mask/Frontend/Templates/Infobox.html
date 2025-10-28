@@ -1,0 +1,33 @@
+<div class="card p-3">
+
+<f:if condition="{data.tx_mask_description}">
+    {data.tx_mask_description -> f:format.html()}
+</f:if>
+
+    <f:if condition="{data.tx_mask_elements}">
+        <table>
+        <tr>
+            <f:for each="{data.tx_mask_elements}" as="data_item">
+                <td>
+                    <f:if condition="{data_item.tx_mask_key}">
+                        {data_item.tx_mask_key}
+                    </f:if>
+                </td>
+                <td>
+                    <f:if condition="{data_item.tx_mask_value}">
+                        {data_item.tx_mask_value}
+                    </f:if>
+                </td>
+            </f:for>
+        </tr>
+        </table>
+    </f:if>
+
+</div>
+
+<f:if condition="{data.tx_mask_link}">
+    <f:link.typolink parameter="{data.tx_mask_link}" class="btn btn-primary">
+        {data.tx_mask_linklabel}
+    </f:link.typolink>
+</f:if>
+
