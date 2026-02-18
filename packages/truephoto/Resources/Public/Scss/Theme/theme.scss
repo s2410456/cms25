@@ -1,0 +1,215 @@
+//
+// Variables
+//
+@import "variables";
+
+//
+// Import needed Bootstrap Package Files
+//
+@import "EXT:bootstrap_package/Resources/Public/Scss/bootstrap5/theme";
+@import "header";
+@import "gallerie";
+@import "news";
+@import "mask";
+/* ===== GLOBAL THEME ===== */
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: #000;
+  color: #fff;
+}
+
+/* weniger aggressiv als frame + frame global */
+main .frame + .frame {
+  margin-top: 30px;
+}
+
+/* Spezialfall bleibt klein(My Pictures und Bilder) */
+#c32 + .frame {
+  margin-top: 6px;
+  padding-bottom: 10px;
+}
+
+/* Container Hintergrund */
+main,
+.page-wrapper {
+  background: #000;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  color: #fff;
+  letter-spacing: 0.2px;
+}
+
+p {
+  color: #d8d8d8;
+}
+
+/* Links */
+a {
+  color: #cfcfcf;
+  text-decoration-color: rgba(255,255,255,.25);
+  text-underline-offset: 3px;
+  transition: color .2s ease, text-decoration-color .2s ease;
+}
+
+a:hover {
+  color: #fff;
+  text-decoration-color: rgba(255,255,255,.6);
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  border-radius: 8px !important;
+  padding: 10px 18px !important;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid transparent !important;
+  box-shadow: none !important;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease, transform .12s ease;
+}
+
+.btn:focus,
+.btn:active {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* PRIMARY */
+.btn-primary {
+  background: #2b2b2b !important;
+  color: #fff !important;
+  border-color: #3a3a3a !important;
+}
+
+.btn-primary:hover {
+  background: #3a3a3a !important;
+  transform: translateY(-1px);
+}
+
+/* SECONDARY */
+.btn-secondary,
+.btn-default {
+  background: #444 !important;
+  color: #fff !important;
+  border-color: #555 !important;
+}
+
+.btn-secondary:hover,
+.btn-default:hover {
+  background: #555 !important;
+}
+
+/* LIGHT */
+.btn-light {
+  background: #fff !important;
+  color: #000 !important;
+  border-color: #ddd !important;
+}
+
+.btn-light:hover {
+  background: #f0f0f0 !important;
+}
+
+/* ===== CARDS ===== */
+.card {
+  background: #0f0f0f;
+  border: 1px solid #1e1e1e;
+  color: #fff;
+  border-radius: 14px;
+}
+
+
+
+
+/* ===== FORMS ===== */
+input, textarea, select {
+  background: #111;
+  border: 1px solid #333;
+  color: #fff;
+  border-radius: 10px;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #00aaff;
+  outline: none;
+}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #000; }
+::-webkit-scrollbar-thumb { background: #444; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #666; }
+
+/* =========================================
+   Breadcrumb Section – Dark Theme
+   ========================================= */
+
+.breadcrumb-section {
+  background: transparent;
+  padding: 12px 0;
+}
+
+/* Liste */
+.breadcrumb {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* Trennzeichen */
+.breadcrumb-item + .breadcrumb-item::before {
+  content: "/";
+  color: rgba(255,255,255,0.35);
+  padding: 0 6px;
+}
+
+/* Links */
+.breadcrumb-link {
+  color: rgba(255,255,255,0.7);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+}
+
+/* Alle inneren Spans übernehmen die Farbe */
+.breadcrumb-link *,
+.breadcrumb-item.active * {
+  color: inherit;
+}
+
+/* Hover */
+.breadcrumb-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Aktive Seite */
+.breadcrumb-item.active {
+  color: #ffffff;
+  opacity: 0.95;
+  font-size: 0.9rem;
+}
+
+/* Accessibility */
+.breadcrumb a:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+
+
+
+
+
+
+
+

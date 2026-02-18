@@ -1,0 +1,24 @@
+.flex-row-reverse {
+    flex-direction: row-reverse !important;
+}
+
+.collage-wrapper {
+    column-width: 300px !important;
+    display: block !important;
+}
+
+.collage-item {
+    break-inside: avoid;
+    margin-bottom: 1rem;
+}
+
+.collage-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 0.5rem;
+}
+
+
+
+

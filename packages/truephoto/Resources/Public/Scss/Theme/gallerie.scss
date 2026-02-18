@@ -1,0 +1,185 @@
+/* */
+
+#c47 .gallery-row{
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 20px !important;
+}
+
+/* Responsive */
+@media (max-width: 1200px){
+  #c47 .gallery-row{ grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+}
+@media (max-width: 768px){
+  #c47 .gallery-row{ grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+@media (max-width: 480px){
+  #c47 .gallery-row{ grid-template-columns: 1fr !important; }
+}
+
+/* Items dürfen nicht “schmal” werden */
+#c47 .gallery-row > *{
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+}
+
+/* Bilder größer + schöner */
+#c47 .gallery-row img{
+  width: 100% !important;
+  height: 280px !important;
+  object-fit: cover !important;
+  display: block !important;
+  border-radius: 14px !important;
+}
+
+/* mehr Abstand nach unten unter der Galerie */
+#c47{ margin-bottom: 64px !important; }
+#c47 .gallery-row img{
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity .6s ease, transform .6s ease;
+}
+#c47 .gallery-row img.is-visible{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/*durchklicker*/
+
+.f3-widget-paginator.pagination {
+  justify-content: center;
+  gap: 8px;
+  margin-top: 32px;
+}
+
+/* Alle Items */
+.f3-widget-paginator .page-item {
+  margin: 0;
+}
+
+/* Links / Punkte */
+.f3-widget-paginator .page-link {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.15);
+  color: #cfcfcf;
+
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+/* Hover */
+.f3-widget-paginator .page-link:hover {
+  background: rgba(255,255,255,0.08);
+  color: #ffffff;
+}
+
+/* Aktive Seite */
+.f3-widget-paginator .page-item.active .page-link {
+  background: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
+  font-weight: 600;
+}
+
+/* Disabled (<< <) */
+.f3-widget-paginator .page-item.disabled .page-link {
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+/* Pfeile minimal anders */
+.f3-widget-paginator .page-item.first .page-link,
+.f3-widget-paginator .page-item.last .page-link,
+.f3-widget-paginator .page-item.previous .page-link,
+.f3-widget-paginator .page-item.next .page-link {
+  font-size: 0.8rem;
+}
+
+/* =========================================
+   Gallery Pagination – Dark / Editorial
+   ========================================= */
+
+.pagination {
+  justify-content: center;
+  gap: 6px;
+  margin-top: 40px;
+  flex-wrap: wrap; /* wichtig bei vielen Seiten */
+}
+
+/* Grundstil */
+.pagination .page-item {
+  margin: 0;
+}
+
+/* Links */
+.pagination .page-link {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.15);
+  color: #cfcfcf;
+
+  min-width: 36px;
+  height: 36px;
+  padding: 0 10px;
+
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+/* Hover */
+.pagination .page-link:hover {
+  background: rgba(255,255,255,0.08);
+  color: #ffffff;
+}
+
+/* Aktive Seite */
+.pagination .page-item.active .page-link {
+  background: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
+  font-weight: 600;
+}
+
+/* Next-Link dezenter */
+.pagination .page-item-next .page-link {
+  padding: 0 16px;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Accessibility / Fokus */
+.pagination .page-link:focus {
+  box-shadow: none;
+  outline: none;
+}
+
+/* Mobile etwas kompakter */
+@media (max-width: 768px) {
+  .pagination {
+    gap: 4px;
+  }
+
+  .pagination .page-link {
+    min-width: 32px;
+    height: 32px;
+    font-size: 0.8rem;
+  }
+}
+
+

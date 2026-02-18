@@ -1,0 +1,60 @@
+
+
+/* Header bleibt schwarz */
+#page-header {
+  background: #000 !important;
+}
+
+
+#page-header .nav-link {
+  color: #ddd !important;
+}
+
+/* Haupt-Container: Flex */
+#page-header .container-mainnavigation {
+  display: flex !important;
+  align-items: center !important;
+}
+
+/* Navigation nimmt restliche Breite */
+#page-header #mainnavigation.navbar-collapse {
+  display: flex !important;
+  flex: 1 1 auto !important;
+  justify-content: flex-end !important;
+}
+
+/* UL wirklich nach rechts schieben */
+#page-header #mainnavigation .navbar-nav {
+  margin-left: auto !important;
+  margin-right: 0 !important;
+  justify-content: flex-end !important;
+}
+
+/* Sicherheit gegen Bootstrap Utilities */
+#page-header #mainnavigation .navbar-nav.ms-auto {
+  margin-left: auto !important;
+}
+
+/* Logo links fixiert, sauber zentriert */
+#page-header .navbar-brand-logo-normal {
+  display: flex !important;
+  align-items: center !important;
+  line-height: 0 !important;
+  padding: 0 !important;
+  margin-right: 32px !important;
+}
+/* Logo größer machen */
+#page-header .navbar-brand img,
+#page-header .navbar-brand-logo-normal,
+#page-header .navbar-brand-logo-inverted {
+  max-height: 100px !important;
+  height: auto !important;
+  width: auto !important;
+}
+
+/* damit der Header das größere Logo auch "zulässt" */
+#page-header.navbar {
+  min-height: 130px !important;
+}
+
+

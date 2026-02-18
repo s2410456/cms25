@@ -1,0 +1,161 @@
+.banner {
+  background: #141414;
+  border-radius: 18px;
+  padding: 26px 10px;
+  margin-bottom: 16px;
+
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+
+.banner h2 {
+  margin-bottom: 18px;
+  color: #ffffff;
+}
+
+/* Spruch selbst */
+.banner .quote {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 0;
+
+  color: #e6e6e6;
+  font-size: 1.4rem;
+  line-height: 1.4;
+}
+
+/*dezente Hervorhebung */
+.banner .quote::before,
+.banner .quote::after {
+  content: "“";
+  color: #444;
+}
+
+.banner .quote::after {
+  content: "”";
+}
+/*Generic Gallery*/
+
+/* den Plugin-Wrapper als "Zentrier-Container" verwenden */
+.frame-type-genericgallery_pi1 .tx-genericgallery-pi1 {
+  display: flex;
+  justify-content: center;
+}
+
+/* Carousel selbst mittig + fixe Max-Breite (passt zu 900px Bildern) */
+.frame-type-genericgallery_pi1 .tx-genericgallery-pi1 .carousel {
+  width: 100%;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Bild innerhalb des Slides sicher zentrieren */
+.frame-type-genericgallery_pi1 .tx-genericgallery-pi1 .carousel-item img {
+  display: block;
+  margin: 0 auto;
+}
+/*HERO==================*/
+/* About Hero */
+.about-hero {
+  background: #141414;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 18px;
+  padding: 40px 28px;
+  margin-bottom: 56px;
+}
+
+.about-hero__img {
+  border-radius: 16px;
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.about-hero__title {
+  color: #fff;
+  margin: 0 0 14px 0;
+  line-height: 1.15;
+  font-size: clamp(1.8rem, 3vw, 3rem);
+}
+
+.about-hero__text {
+  color: #d0d0d0;
+  margin: 0;
+  line-height: 1.6;
+  font-size: 1.05rem;
+  max-width: 70ch;
+}
+
+/* Mobile etwas kompakter */
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 28px 18px;
+  }
+}
+
+/* Story: Side-by-side Layout */
+.about-story--side {
+  background: #141414;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 18px;
+  padding: 28px 24px;
+  margin-bottom: 44px;
+}
+
+.about-story__inner {
+  display: flex;
+  gap: 28px;
+  align-items: stretch; /* 🔑 gleiche Höhe */
+}
+
+/* Text */
+.about-story__content {
+  flex: 1 1 60%;
+}
+
+.about-story__title {
+  color: #fff;
+  margin: 0 0 12px 0;
+  font-size: 1.7rem;
+  line-height: 1.2;
+}
+
+.about-story__text {
+  color: #d0d0d0;
+  line-height: 1.7;
+  font-size: 1.05rem;
+  max-width: 70ch;
+}
+
+/* Bild */
+.about-story__media {
+  flex: 0 0 38%;
+  position: relative;
+}
+
+.about-story__img {
+  width: 100%;
+  height: 100%;              /* 🔑 passt sich Text an */
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+/* Mobile: wieder untereinander */
+@media (max-width: 768px) {
+  .about-story__inner {
+    flex-direction: column;
+  }
+
+  .about-story__media {
+    height: auto;
+  }
+
+  .about-story__img {
+    height: auto;
+  }
+}
+

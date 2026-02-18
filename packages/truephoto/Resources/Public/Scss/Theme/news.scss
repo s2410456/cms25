@@ -1,0 +1,151 @@
+
+
+/* Card */
+.news .news-list-view .article {
+  background: #0b0b0b;
+  border-radius: 18px;
+  padding: 26px;
+  margin: 0 0 26px 0;
+
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  column-gap: 28px;
+  row-gap: 10px;
+  align-items: start;
+
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+/* Seperatoren löschen */
+.news .news-list-view .article *,
+.news .news-list-view .article::before,
+.news .news-list-view .article::after {
+  box-shadow: none !important;
+}
+
+.news .news-list-view .article hr,
+.news .news-list-view .article .footer p::before,
+.news .news-list-view .article .footer p::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Bild in column 1 forcen */
+.news .news-list-view .news-img-wrap {
+  grid-column: 1;
+  grid-row: 1 / span 3;
+  margin: 0 !important;
+}
+
+/* weißen Background löschen */
+.news .news-list-view .news-img-wrap span,
+.news .news-list-view .news-img-wrap span a {
+  background: none !important;
+  padding: 0 !important;
+}
+
+/* bild*/
+.news .news-list-view .news-img-wrap img {
+  width: 160px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Header in column 2*/
+.news .news-list-view .article .header {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0;
+}
+
+.news .news-list-view .article .header h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+.news .news-list-view .article .header h3 a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.news .news-list-view .article .header h3 a:hover {
+  color: #cfcfcf;
+}
+
+/* Teaser in column2*/
+.news .news-list-view .article .teaser-text {
+  grid-column: 2;
+  grid-row: 2;
+  margin: 0;
+
+  color: #cfcfcf;
+  line-height: 1.6;
+  max-width: 70ch;
+}
+
+/* Alten text link weg und mit button ersetzen */
+.news .news-list-view .article .teaser-text a.more {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-top: 14px;
+  padding: 9px 18px;
+
+  border-radius: 999px;
+  background: #2a2a2a;
+  color: #fff;
+  text-decoration: none;
+
+  font-size: 0.9rem;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.news .news-list-view .article .teaser-text a.more:hover {
+  background: #3a3a3a;
+}
+
+/* Footer/date klein und sauber */
+.news .news-list-view .article .footer {
+  grid-column: 2;
+  grid-row: 3;
+  margin: 0;
+  padding: 0;
+}
+
+.news .news-list-view .article .footer p {
+  margin: 10px 0 0 0;
+}
+
+.news .news-list-view .news-list-date {
+  color: #7d7d7d;
+  font-size: 0.78rem;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .news .news-list-view .article {
+    grid-template-columns: 1fr;
+  }
+
+  .news .news-list-view .news-img-wrap {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .news .news-list-view .news-img-wrap img {
+    width: 100%;
+    height: 190px;
+  }
+
+  .news .news-list-view .article .header,
+  .news .news-list-view .article .teaser-text,
+  .news .news-list-view .article .footer {
+    grid-column: 1;
+  }
+}
