@@ -1,0 +1,21 @@
+{
+    "name": "fhooe/truephoto",
+    "type": "typo3-cms-extension",
+    "description": "",
+    "homepage": "https://fhooe.at/",
+    "license": ["GPL-2.0-or-later"],
+    "keywords": ["TYPO3 CMS"],
+    "require": {
+        "bk2k/bootstrap-package": "^15.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Fhooe\\Truephoto\\": "Classes/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "truephoto"
+        }
+    }
+}

@@ -1,0 +1,4 @@
+name: fhooe/truephoto
+label: 'truephoto'
+dependencies:
+  - bootstrap-package/full

@@ -1,0 +1,28 @@
+plugin:
+  bootstrap_package:
+    settings:
+      scss:
+        primary: '#eb3e4a'
+        secondary: '#013859'
+    view:
+      layoutRootPath: 'EXT:truephoto/Resources/Private/Layouts/'
+      partialRootPath: 'EXT:truephoto/Resources/Private/Partials/'
+      templateRootPath: 'EXT:truephoto/Resources/Private/Templates/'
+  bootstrap_package_contentelements:
+    view:
+      layoutRootPath: 'EXT:truephoto/Resources/Private/Layouts/ContentElements/'
+      partialRootPath: 'EXT:truephoto/Resources/Private/Partials/ContentElements/'
+      templateRootPath: 'EXT:truephoto/Resources/Private/Templates/ContentElements/'
+page:
+  logo:
+    file: 'EXT:truephoto/Resources/Public/Images/logo.svg'
+    fileInverted: 'EXT:truephoto/Resources/Public/Images/logo-inverted.svg'
+    width: 192
+    alt: 'My Site Package'
+    linktitle: 'My Site Package'
+  favicon:
+    file: 'EXT:truephoto/Resources/Public/Icons/favicon.ico'
+  fluidtemplate:
+    layoutRootPath: 'EXT:truephoto/Resources/Private/Layouts/Page/'
+    partialRootPath: 'EXT:truephoto/Resources/Private/Partials/Page/'
+    templateRootPath: 'EXT:truephoto/Resources/Private/Templates/Page/'

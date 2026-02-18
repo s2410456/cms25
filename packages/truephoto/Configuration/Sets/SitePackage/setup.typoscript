@@ -1,0 +1,49 @@
+@import 'EXT:mask/Configuration/TypoScript/setup.typoscript'
+@import 'EXT:news/Configuration/TypoScript/setup.typoscript'
+@import 'EXT:generic_gallery/Configuration/Routes/Default.yaml'
+
+
+page {
+    includeCSS {
+        theme = EXT:truephoto/Resources/Public/Scss/Theme/theme.scss
+        maskElements = EXT:truephoto/Resources/Public/Css/mask-elements.css
+
+
+    }
+
+    includeJSLibs {
+
+    }
+
+    includeJS {
+
+    }
+
+    includeJSFooterlibs {
+
+    }
+
+    includeJSFooter {
+        truephoto_scripts = EXT:truephoto/Resources/Public/JavaScript/main.js
+    }
+}
+
+page.config.contentObjectExceptionHandler=0
+
+lib.maskContentElement {
+    templateRootPaths {
+        5 = EXT:bootstrap_package/Resources/Private/Templates/ContentElements
+    }
+    partialRootPaths {
+        5 = EXT:bootstrap_package/Resources/Private/Partials/ContentElements
+    }
+    layoutRootPaths {
+        5 = EXT:bootstrap_package/Resources/Private/Layouts/ContentElements
+    }
+}
+
+
+
+
+
+

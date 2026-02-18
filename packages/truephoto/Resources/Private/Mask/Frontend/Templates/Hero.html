@@ -1,0 +1,37 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+      data-namespace-typo3-fluid="true">
+<f:layout name="Default" />
+<f:section name="Main">
+    <div class="about-hero">
+        <div class="row align-items-center g-4">
+
+            <!-- Bild -->
+            <div class="col-12 col-md-5 about-hero__media">
+                <f:if condition="{data.tx_mask_bild_hero}">
+                    <f:for each="{data.tx_mask_bild_hero}" as="file" iteration="it">
+                        <f:if condition="{it.isFirst}">
+                            <f:media file="{file}" class="img-fluid about-hero__img" />
+                        </f:if>
+                    </f:for>
+                </f:if>
+            </div>
+
+            <!-- Text -->
+            <div class="col-12 col-md-7 about-hero__content">
+                <f:if condition="{data.tx_mask_ueberschrift_hero}">
+                    <h1 class="about-hero__title">
+                        {data.tx_mask_ueberschrift_hero -> f:format.nl2br()}
+                    </h1>
+                </f:if>
+
+                <f:if condition="{data.tx_mask_textarea_hero}">
+                    <p class="about-hero__text">
+                        {data.tx_mask_textarea_hero -> f:format.nl2br()}
+                    </p>
+                </f:if>
+            </div>
+
+        </div>
+    </div>
+</f:section>
+</html>

@@ -1,0 +1,24 @@
+@import './PageTsConfig/BackendLayouts/'
+
+RTE {
+    default {
+        preset = truephoto
+    }
+}
+
+TCEFORM {
+    pages {
+
+    }
+    tt_content {
+
+    }
+}
+
+TCEMAIN {
+
+}
+
+tx_news.templateLayouts{
+    1 = truephoto
+}
