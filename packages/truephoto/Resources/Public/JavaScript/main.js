@@ -1,7 +1,7 @@
 console.log('WE LOVE TYPO3');
 /*Bilder erscheinen Hauptseite*/
 document.addEventListener("DOMContentLoaded", () => {
-    const images = document.querySelectorAll('.frame [class*="gallery"] img');
+    const images = document.querySelectorAll('.frame-type-gallery .gallery-item img');
 
     const observer = new IntersectionObserver(
         (entries) => {

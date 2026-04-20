@@ -1,5 +1,6 @@
 @import './PageTsConfig/BackendLayouts/'
 
+
 RTE {
     default {
         preset = truephoto
@@ -11,6 +12,8 @@ TCEFORM {
 
     }
     tt_content {
+        layout.addItems.10 = ---------
+        layout.addItems.11 = Custom Card Eqipment
 
     }
 }

@@ -1,0 +1,88 @@
+
+.card-group-element {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  gap: 20px;
+}
+
+/* Einzelne Card-Items normalisieren */
+.card-group-element-item {
+  width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Card selbst: dunkles Design passend zur Site */
+.card-group-element-item .card {
+  background: #0b0b0b;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-group-element-item .card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255,255,255,0.15);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+}
+
+/* Bild oben: einheitliche Höhe, kein Überlauf */
+.card-group-element-item .card-img-top {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  order: 1;
+}
+
+.card-group-element-item .card-img-top picture,
+.card-group-element-item .card-img-top img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.card-group-element-item .card:hover .card-img-top img {
+  transform: scale(1.06);
+}
+
+/* Card Body */
+.card-group-element-item .card-body {
+  padding: 16px 18px;
+  flex: 1;
+}
+
+.card-group-element-item .card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  margin: 0 0 8px 0;
+}
+
+.card-group-element-item .card-body p {
+  color: #cfcfcf;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* ── Responsive ── */
+
+/* 2 Karten auf Tablets */
+@media (max-width: 1199px) {
+  .card-group-element {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+/* 1 Karte auf Mobile */
+@media (max-width: 575px) {
+  .card-group-element {
+    grid-template-columns: 1fr !important;
+  }
+}

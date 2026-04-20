@@ -149,3 +149,88 @@
     grid-column: 1;
   }
 }
+
+/* Wrapper komplett neutralisieren */
+.news .news-img-wrap {
+  width: 120px;
+  height: 80px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  background: transparent !important;
+  padding: 0 !important;
+}
+
+/* LINK ist der Übeltäter → resetten */
+.news .news-img-wrap a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  line-height: 0; /* 🔥 entfernt Inline-Gap */
+}
+
+/* Bild richtig reinpressen */
+.news .news-img-wrap img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  display: block;
+  margin: 0 !important;
+}
+
+/* Wrapper komplett neutralisieren – NUR für List-View */
+.news .news-list-view .news-img-wrap {
+  width: 120px;
+  height: 80px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  background: transparent !important;
+  padding: 0 !important;
+}
+
+/* LINK ist der Übeltäter → resetten – NUR für List-View */
+.news .news-list-view .news-img-wrap a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  line-height: 0;
+}
+
+/* Bild richtig reinpressen – NUR für List-View */
+.news .news-list-view .news-img-wrap img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  display: block;
+  margin: 0 !important;
+}
+
+/* ── Detail-View: Bild vollständig anzeigen ── */
+.news-single .news-img-wrap {
+  width: auto !important;
+  height: auto !important;
+  overflow: visible !important;
+}
+
+.news-single .news-img-wrap a {
+  display: block;
+  height: auto !important;
+  line-height: 0;
+}
+
+.news-single .news-img-wrap img {
+  width: 100% !important;
+  height: auto !important;
+  object-fit: unset !important;
+  display: block;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+

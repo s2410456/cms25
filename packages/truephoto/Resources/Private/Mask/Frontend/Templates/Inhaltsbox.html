@@ -15,7 +15,16 @@
                         {data.bodytext -> f:format.html()}
                     </div>
                 </f:if>
-            </div>
+
+
+            <!-- BUTTON -->
+            <f:if condition="{data.tx_mask_galleriebutton}">
+                <div class="mask-gallerybutton mt-3">
+                    {data.tx_mask_galleriebutton -> f:format.html()}
+                </div>
+            </f:if>
+
+        </div>
 
             <!-- BILD -->
             <div class="col-md-4

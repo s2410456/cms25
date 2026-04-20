@@ -11,6 +11,7 @@
 @import "gallerie";
 @import "news";
 @import "mask";
+@import "eqipment";
 /* ===== GLOBAL THEME ===== */
 
 :root {
@@ -205,6 +206,71 @@ input:focus, textarea:focus, select:focus {
   box-shadow: none;
 }
 
+/* Radio Button Gruppe besser lesbar */
+.form-element-radio {
+
+  .form-check {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .form-check-input {
+    background-color: #111;       // dunkler Hintergrund
+    border: 2px solid #aaa;       // sichtbarer Rand
+    width: 1.2rem;
+    height: 1.2rem;
+    cursor: pointer;
+
+    &:checked {
+      background-color: #fff;     // aktiver Zustand gut sichtbar
+      border-color: #fff;
+    }
+
+    &:focus {
+      box-shadow: 0 0 0 0.2rem rgba(255,255,255,0.25);
+    }
+  }
+
+  .form-check-label {
+    color: #fff;                 // Text hell machen
+    font-size: 1rem;
+    cursor: pointer;
+  }
+
+  .form-text {
+    color: #bbb;                 // Beschreibung leicht heller
+    font-size: 0.9rem;
+  }
+}
+.form-element-radio {
+
+  display: flex;
+  flex-direction: column;
+
+  /* Frage nach oben holen */
+  .form-text {
+    order: -1;              // nach oben verschieben
+    margin-bottom: 0.75rem;
+    color: #ddd;
+    font-size: 1rem;
+    font-weight: 500;
+  }
+
+  /* Radio Gruppe darunter */
+  [role="radiogroup"] {
+    order: 1;
+  }
+
+  .form-check {
+    margin-bottom: 0.5rem;
+  }
+
+  .form-check-label {
+    color: #fff;
+    font-size: 1rem;
+  }
+}
 
 
 
