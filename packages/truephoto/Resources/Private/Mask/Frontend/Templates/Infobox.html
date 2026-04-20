@@ -1,0 +1,23 @@
+<f:if condition="{data.tx_mask_description}">
+    {data.tx_mask_description -> f:format.html()}
+</f:if>
+<f:if condition="{data.tx_mask_elements}">
+    <ul>
+        <f:for each="{data.tx_mask_elements}" as="data_item">
+            <li>
+                <f:if condition="{data_item.tx_mask_key}">
+                    {data_item.tx_mask_key}
+                </f:if>
+                <f:if condition="{data_item.tx_mask_value}">
+                    {data_item.tx_mask_value}
+                </f:if>
+            </li>
+        </f:for>
+    </ul>
+</f:if>
+<f:if condition="{data.tx_mask_link}">
+    <f:link.typolink parameter="{data.tx_mask_link}"></f:link.typolink>
+</f:if>
+<f:if condition="{data.tx_mask_linklabel}">
+    {data.tx_mask_linklabel}
+</f:if>

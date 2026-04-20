@@ -1,0 +1,121 @@
+
+renderingOptions:
+  submitButtonLabel: Abschicken
+type: Form
+identifier: kWMContactForm
+label: KWMContactForm
+prototypeName: standard
+finishers:
+  -
+    options:
+      message: 'Danke für Ihre Nachricht'
+      contentElementUid: ''
+    identifier: Confirmation
+  -
+    options:
+      subject: 'Juhu du geile Sau'
+      recipients:
+        '{email-1}': '{text-2}'
+      senderAddress: s2410456021@fhooe.at
+      senderName: ''
+      addHtmlPart: true
+      attachUploads: true
+      title: ''
+      translation:
+        language: ''
+    identifier: EmailToSender
+    defaultValue: ''
+  -
+    options:
+      subject: 'ES HOT SI WOS DAU'
+      recipients:
+        s2410456021@fhooe.at: KWM
+      senderAddress: '{email-1}'
+      senderName: '{text-2}'
+      addHtmlPart: true
+      attachUploads: true
+      translation:
+        language: ''
+      title: ''
+    identifier: EmailToReceiver
+    defaultValue: ''
+renderables:
+  -
+    renderingOptions:
+      previousButtonLabel: 'Previous step'
+      nextButtonLabel: 'Next step'
+    type: Page
+    identifier: page-1
+    label: Kontaktdaten
+    renderables:
+      -
+        defaultValue: ''
+        type: Text
+        identifier: text-1
+        label: Vorname
+        properties:
+          elementDescription: 'Bitte geben Sie Ihren Vornamen ein'
+          fluidAdditionalAttributes:
+            placeholder: Vorname
+            required: required
+        validators:
+          -
+            identifier: NotEmpty
+      -
+        defaultValue: ''
+        type: Text
+        identifier: text-2
+        label: Nachname
+        properties:
+          fluidAdditionalAttributes:
+            placeholder: Nachname
+            required: required
+          validationErrorMessages:
+            -
+              code: 1221560910
+              message: 'Verpflichtendes Feld'
+            -
+              code: 1221560718
+              message: 'Verpflichtendes Feld'
+            -
+              code: 1347992400
+              message: 'Verpflichtendes Feld'
+            -
+              code: 1347992453
+              message: 'Verpflichtendes Feld'
+        validators:
+          -
+            identifier: NotEmpty
+      -
+        defaultValue: ''
+        type: Email
+        identifier: email-1
+        label: 'Email Adresse'
+        properties:
+          fluidAdditionalAttributes:
+            required: required
+        validators:
+          -
+            identifier: EmailAddress
+          -
+            identifier: NotEmpty
+  -
+    renderingOptions:
+      previousButtonLabel: 'Previous step'
+      nextButtonLabel: 'Next step'
+    type: Page
+    identifier: page-2
+    label: Step
+    renderables:
+      -
+        defaultValue: ''
+        type: Textarea
+        identifier: textarea-1
+        label: Kommentar
+  -
+    renderingOptions:
+      previousButtonLabel: 'Previous step'
+      nextButtonLabel: 'Next step'
+    type: SummaryPage
+    identifier: summarypage-1
+    label: Zusammenfassung
